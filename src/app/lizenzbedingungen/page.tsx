@@ -66,7 +66,9 @@ export default function Lizenzbedingungen() {
               <li>
                 (2) Zusätzlich gelten die{" "}
                 <a
-                  href="#"
+                  href="https://avanto-vr.com/agb/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-accent underline underline-offset-2 hover:text-accent/80"
                 >
                   Allgemeinen Geschäftsbedingungen (AGB) der AVANTO VR
@@ -292,7 +294,9 @@ export default function Lizenzbedingungen() {
               <li>
                 (2) Details ergeben sich aus der{" "}
                 <a
-                  href="#"
+                  href="https://avanto-vr.com/datenschutz/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-accent underline underline-offset-2 hover:text-accent/80"
                 >
                   Datenschutzerklärung
@@ -329,7 +333,9 @@ export default function Lizenzbedingungen() {
               <li>
                 (1) Es gelten ergänzend die{" "}
                 <a
-                  href="#"
+                  href="https://avanto-vr.com/agb/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-accent underline underline-offset-2 hover:text-accent/80"
                 >
                   AGB der AVANTO VR Solutions GmbH
