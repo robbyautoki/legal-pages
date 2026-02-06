@@ -5,7 +5,13 @@ const pages = [
     href: "/lizenzbedingungen",
     title: "Lizenzbedingungen",
     description:
-      "Unsere Lizenzbedingungen regeln die Nutzung unserer Software und Dienstleistungen.",
+      "Lizenz- und Nutzungsbedingungen für die ESYSYNC CMS-Freilizenz.",
+  },
+  {
+    href: "/impressum",
+    title: "Impressum",
+    description:
+      "Angaben gemäß gesetzlicher Vorgaben zur Anbieterkennzeichnung.",
   },
 ];
 
